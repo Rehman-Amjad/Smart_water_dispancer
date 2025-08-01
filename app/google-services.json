@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "346080364185",
+    "firebase_url": "https://waterdispenserdata-fd826-default-rtdb.firebaseio.com",
+    "project_id": "waterdispenserdata-fd826",
+    "storage_bucket": "waterdispenserdata-fd826.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346080364185:android:042de4be24066015199a08",
+        "android_client_info": {
+          "package_name": "com.example.safesocietyalertsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgzGWbj4soHePv5J6FvNhh6DgtLtNG_sM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
